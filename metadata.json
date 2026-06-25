@@ -1,0 +1,6 @@
+{
+  "name": "Apex Plumbing Services & CMS",
+  "description": "A premium, conversion-optimized plumbing service website featuring interactive service pages, instant quote requests, local SEO features, and a comprehensive CMS admin dashboard for lead and content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
